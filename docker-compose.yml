@@ -1,0 +1,7 @@
+services:
+  kai-lab:
+    build: .
+    container_name: kai-inspired-lab
+    ports:
+      - "8080:80"
+    restart: unless-stopped
